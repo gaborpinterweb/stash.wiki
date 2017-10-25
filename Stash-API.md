@@ -1,5 +1,3 @@
-# Stash REST API
-
 ## Configuration
 
 Stash Backend requires Java 8 or higher and PostgreSQL server to run. In the following configuration file (`config.yml`) we can specify some of the credentials of the Stash Backend Application.
