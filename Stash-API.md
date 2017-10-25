@@ -1,9 +1,9 @@
 ## Table of contents
 
-1. [App service](#app-service)
-2. [User service](#user-service)
-3. [Documents service](#documents-service)
-4. [Files service](#files-service)
+1. [App service](#1-app-service)
+2. [User service](#2-user-service)
+3. [Documents service](#3-documents-service)
+4. [Files service](#4-files-service)
 
 ## 1. App service
 
