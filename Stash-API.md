@@ -1,15 +1,9 @@
-## Configuration
+## Table of contents
 
-Stash Backend requires Java 8 or higher and PostgreSQL server to run. In the following configuration file (`config.yml`) we can specify some of the credentials of the Stash Backend Application.
-
-```yml
-db_host: postgres
-db_port: 5678
-db_user: postgres
-db_password: 1234
-is_app_reg_open: true
-```
-
+1. [App service](#app-service)
+2. [User service](#user-service)
+3. [Documents service](#documents-service)
+4. [Files service](#files-service)
 
 ## 1. App service
 
@@ -39,7 +33,7 @@ The simplest way to register and authenticate users.
 - Login user
 - Logout user
 
-## 3. Documents / objects service
+## 3. Documents service
 
 The simplest way to store and retreive data.
 
@@ -49,22 +43,8 @@ The simplest way to store and retreive data.
 - PUT (app auth required)
 - Access keys (write access: owners, read: whitelisting/backlisting) - implement a simple way
 
-## 4. Files
+## 4. Files service
 
 - POST / GET files
 - Access keys
-
-## X. Catalog service (collections, data, )
-
-| Action            | Method | URL                  | Mandatory fields                            |
-| ----------------- | ------ | -------------------- | --------------------------------------- |
-| Create collection | POST   | apps/:id/collections | `app_secret`, `collection_id`, `fields` |
-| Delete collection | DELETE | apps/:id/collections | `app_secret`, `collection_id`           |
-
-## User service artefacts / Artefact service
-
-- Collection service
-- Create user artefact ?
-- Update user artefact ?
-- Delte user artefact ?
 
