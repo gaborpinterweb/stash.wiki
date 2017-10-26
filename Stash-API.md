@@ -11,10 +11,23 @@ Create and manage apps within Stash Backend. Each app will be represented with i
 
 | Action                       | Method | URL                    | Auth? | Mandatory fields                                     |
 | ---------------------- | --------- | ----------------- | ------ | ---------------------------------------- |
-| Create application    | POST      | /apps                | No     | `app_id`, `app_secret`, `master_email` |
+| [Create application](#create-application)    | POST      | /apps                | No     | `app_id`, `app_secret`, `master_email` |
 | Auth application       | POST      | /apps/:id/auth | No    |  `app_id`, `app_secret`                         |
 | Get application         | GET        | /apps/:id          | Yes    |  `app_id`                                              |
 | Delete application    | DELETE   | /apps/:id          | Yes    |  `app_id`                                              |
+
+### Create application
+
+#### Request body
+
+| Property          | Type   | Mandatory |
+| ----------------- | ------ | --------- |
+| `app_id`          | String | true      |
+| `app_secret`      | String | true      |
+| `master_email`    | String | true      |
+| `app_name`        | String | false     |
+| `app_description` | String | false     |
+
 
 ## 2. User service
 
