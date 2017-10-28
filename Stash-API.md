@@ -9,14 +9,18 @@
 
 Create and manage apps within Stash Backend. Each app will be represented with its own schema in Postgres.
 
-| Action                       | Method | URL                    | Auth? | Mandatory fields                                     |
-| ---------------------- | --------- | ----------------- | ------ | ---------------------------------------- |
-| [Create application](#create-application)    | POST      | /apps                | No     | `app_id`, `app_secret`, `master_email` |
-| Auth application       | POST      | /apps/:id/auth | No    |  `app_id`, `app_secret`                         |
-| Get application         | GET        | /apps/:id          | Yes    |  `app_id`                                              |
-| Delete application    | DELETE   | /apps/:id          | Yes    |  `app_id`                                              |
+| Action                                    | Method | URL        | App auth required |
+| ----------------------------------------- | ------ | ---------- | ----------------- |
+| [Create application](#create-application) | POST   | /apps      | No                |
+| Auth application                          | POST   | /apps/auth | No                |  
+| Get application                           | GET    | /apps      | Yes               |  
+| Delete application                        | DELETE | /apps      | Yes               |                                              |
 
 ### Create application
+
+- Call: POST `/apps`
+- Creates a Stash Backend app
+- This endpoint can be closed within the configuration file
 
 #### Request body
 
