@@ -18,29 +18,6 @@ of the executable application (fat jar) can be also found on
 
 - Java 8 or higher
 - PostgreSQL server
-- Create a configuration YAML file containing the PostgreSQL credentials
-
-Here is an example of a `config.yml` file: 
-
-```yaml
-applicationName: Stash Backend
-isAppCreationOpen: true
-database:
-  url: jdbc:postgresql://localhost:5432/yourDb 
-  user: yourUser
-  password: yourPassword
-  min_size: 8
-  max_size: 32
-  driver_class: org.postgresql.Driver
-  max_wait_for_connection: 1s
-  validation_query: "SELECT 1"
-  check_connection_while_idle: false
-  eviction_interval: 10s
-  min_idle_time: 1 minute
-  properties:
-    char_set: UTF-8
-
-```
 
  ### Running the fat jar application
  
@@ -53,8 +30,6 @@ database:
 
 After the application has succesfully connected to the Postgres server, our application
 will be available at `localhost:8080` and `localhost:8081`.
-
-
 
 ## Exporting a fat jar application
 
