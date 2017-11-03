@@ -1,5 +1,3 @@
-![Stash](https://files.mastodon.social/accounts/avatars/000/222/370/original/e0573970e1117738.png)
-
 Welcome to the Stash wiki!
 
 Here you can find information about how to get started with Stash Backend. 
