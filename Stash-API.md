@@ -5,34 +5,6 @@
 3. [Documents service](#3-documents-service)
 4. [Files service](#4-files-service)
 
-## 1. App service
-
-Create and manage apps within Stash Backend. Each app will be represented with its own schema in Postgres.
-
-| Action                                    | Method | URL        | App auth required |
-| ----------------------------------------- | ------ | ---------- | ----------------- |
-| [Create application](#create-application) | POST   | /apps      | No                |
-| Auth application                          | POST   | /apps/auth | No                |  
-| Get application                           | GET    | /apps      | Yes               |  
-| Delete application                        | DELETE | /apps      | Yes               |                                              |
-
-### Create application
-
-- Call: POST `/apps`
-- Creates a Stash Backend app
-- This endpoint can be closed within the configuration file
-
-#### Request body
-
-| Property          | Type   | Mandatory |
-| ----------------- | ------ | --------- |
-| `app_id`          | String | true      |
-| `app_secret`      | String | true      |
-| `master_email`    | String | true      |
-| `app_name`        | String | false     |
-| `app_description` | String | false     |
-
-
 ## 2. User service
 
 The simplest way to register and authenticate users.
