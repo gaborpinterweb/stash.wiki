@@ -1,5 +1,3 @@
-## 1. App service
-
 Create and manage apps within Stash Backend. Each app will be represented with its own schema in Postgres.
 
 | Action                                        | Method | URL                  | App auth required |
