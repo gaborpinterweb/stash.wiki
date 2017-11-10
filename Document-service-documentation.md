@@ -13,7 +13,6 @@ Store and query `json` based objects in the database.
 - Call: POST `/documents` 
 - App Authentication is required
 - User Authentication is required **if** `documentOwnerId` is provided
-- If `documentOwnerId` is provided, it has to match Authenticated User ID
 
 #### Request body
 
