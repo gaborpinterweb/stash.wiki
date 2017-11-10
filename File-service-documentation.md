@@ -19,7 +19,7 @@ Upload and download files to and from Stash Backend.
 | `file`    | file | true      |
 | `ownerId` | text | false     |
 
-### Get file
+### Download file
 
 - Call: GET `/files/{fileName}?ownerId={ownerId}`
 - App Authentication required
