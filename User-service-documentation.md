@@ -85,7 +85,7 @@ Register, authenticate and manage users for your App.
 | `userCountry`        | String    | false     |
 | `userBirthday`       | timestamp | false     |
 
-### Delete application
+### Delete user
 
 - Call: DELETE `/users/{userId}`
 - App Authentication required
