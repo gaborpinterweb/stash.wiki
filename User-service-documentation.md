@@ -33,20 +33,11 @@ Register, authenticate and manage users for your App.
 | `userCountry`        | String    | false     |
 | `userBirthday`       | timestamp | false     |
 
-### Authenticate application
+### Authenticate user
 
-- Call: POST `/apps/authenticate`
-- Returns an App Authentication Token
-- Use this token alongside with your `appId` to authenticate your App calls
-
-#### Required headers for App authenticaton
-
-```json
-{
-  "X-Auth-App-Id": "12345",
-  "X-Auth-App-Token": "123456789"
-}
-```
+- Call: POST `/users/authenticate`
+- App Authentication required
+- Returns a User Authentication Token
 
 #### Request body
 
@@ -55,14 +46,48 @@ Register, authenticate and manage users for your App.
 | `appId`                 | String | true      |
 | `appSecret`             | String | true      |
 
-### Get application
+### Get user
 
-- Call: GET `/apps`
+- Call: GET `/users/{userId}`
 - App Authentication required
-- Returns authenticated app object
+- Returns a registered user
+
+### Update user
+
+- Call: PUT `/users/{userId}`
+- App Authentication required
+- User Authentication required
+
+#### Required headers for User Authentication
+
+```json
+{
+  "X-Auth-User-Id": "1234",
+  "X-Auth-User-Token": "12345689"
+}
+```
+
+#### Request body
+
+| Property             | Type      | Mandatory |
+| -------------------- | --------- | --------- |
+| `userId`             | String    | false     |
+| `userPasswordHash`   | String    | false     |
+| `userEmail`          | String    | false     |
+| `userEmailSecondary` | String    | false     |
+| `userFirstName`      | String    | false     |
+| `userLastName`       | String    | false     |
+| `userGender`         | String    | false     |
+| `userRole`           | String    | false     |
+| `userAddress`        | String    | false     |
+| `userCity`           | String    | false     |
+| `userZip`            | String    | false     |
+| `userCountry`        | String    | false     |
+| `userBirthday`       | timestamp | false     |
 
 ### Delete application
 
-- Call: DELETE `/apps`
+- Call: DELETE `/users/{userId}`
 - App Authentication required
-- Deletes authenticated app
+- User Authentication required
+- Deletes target authenticated user
