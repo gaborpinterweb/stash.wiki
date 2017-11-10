@@ -2,12 +2,12 @@
 
 Create and manage apps within Stash Backend. Each app will be represented with its own schema in Postgres.
 
-| Action                                        | Method | URL        | App auth required |
-| --------------------------------------------- | ------ | ---------- | ----------------- |
-| [Create application](#create-application)     | POST   | /apps      | No                |
-| [Auth application](#authenticate-application) | POST   | /apps/auth | No                |  
-| Get application                               | GET    | /apps      | Yes               |  
-| Delete application                            | DELETE | /apps      | Yes               |                                              |
+| Action                                        | Method | URL                  | App auth required |
+| --------------------------------------------- | ------ | -------------------- | ----------------- |
+| [Create application](#create-application)     | POST   | `/apps`              | No                |
+| [Auth application](#authenticate-application) | POST   | `/apps/authenticate` | No                |  
+| [Get application](#get-application)           | GET    | `/apps`              | Yes               | 
+| [Delete application](#delete-application)     | DELETE | `/apps`              | Yes               |
 
 ### Create application
 
@@ -50,3 +50,15 @@ Create and manage apps within Stash Backend. Each app will be represented with i
 | ----------------------- | ------ | --------- |
 | `appId`                 | String | true      |
 | `appSecret`             | String | true      |
+
+### Get application
+
+- Call: GET `/apps`
+- App Authentication required
+- Returns authenticated app object
+
+### Delete application
+
+- Call: DELETE `/apps`
+- App Authentication required
+- Deletes authenticated app
