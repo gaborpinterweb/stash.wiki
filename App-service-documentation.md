@@ -35,9 +35,10 @@ Create and manage apps within Stash Backend. Each app will be represented with i
 - Returns an App Authentication Token
 - Use this token alongside with your `appId` to authenticate your App calls
 
+#### Required headers for App authenticaton
+
 ```json
 {
-  // Headers for App authentication
   "X-Auth-App-Id": "12345",
   "X-Auth-App-Token": "123456789"
 }
