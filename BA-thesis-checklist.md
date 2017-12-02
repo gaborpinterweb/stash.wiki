@@ -92,7 +92,7 @@
   - [ ] Include a clear statement in every page - make it right
   - [ ] Include a reference in every second page - make it academic
   - [ ] Include a book reference in every 6th second page - make it academic
-  - [ ] Include REST in every second page - make it focused
+  - [ ] Mention REST/Web Services/BaaS in every second page - make it focused
 
 
 
