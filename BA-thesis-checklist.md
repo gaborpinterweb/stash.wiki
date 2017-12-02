@@ -93,6 +93,7 @@
   - [ ] Include a reference in every second page - make it academic
   - [ ] Include a book reference in every 6th second page - make it academic
   - [ ] Mention REST/Web Services/BaaS in every second page - make it focused
+  - [ ] Each sub chapter should refer back to the previous sub chapter (reasoning flow)
 
 
 
