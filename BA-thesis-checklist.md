@@ -13,19 +13,19 @@
   - [x] How it would be useful
 - State of the art and trends (4-5 pages)
   - [x] Relevant knowledge gathered from studied modules and external sources
-  - [ ] Compare alternative technologies, environments or languages
-    - [ ] AWS
-    - [ ] Firebase
-    - [ ] Google Cloud
-    - [ ] [Parse](http://parseplatform.org)
-    - [ ] Mongo Atlas
-    - [ ] Distributed software development
+  - [x] Compare alternative technologies, environments or languages
+    - [x] AWS
+    - [x] Firebase
+    - [x] Google Cloud
+    - [x] [Parse](http://parseplatform.org)
+    - [x] Mongo Atlas
+    - [x] Distributed software development
 - Requirements specification and solution design (10-15 pages)
-    - [ ] General purpose backend solutions getting popular
-    - [ ] Reinvent the wheel, solving the same problems over and over again
-    - [ ] Maybe useful for 1) Prototyping and 2) Web agencies lilke Shape
-  - [ ] Analysis: Who are the users and which are the intended user experiences
-  - [ ] Specifications - formal functional and non-functional requirements
+    - [x] General purpose backend solutions getting popular
+    - [x] Reinvent the wheel, solving the same problems over and over again
+    - [x] Maybe useful for 1) Prototyping and 2) Web agencies lilke Shape
+  - [x] Analysis: Who are the users and which are the intended user experiences
+  - [x] Specifications - formal functional and non-functional requirements
   - Design of the solution
     - [ ] System architecture
     - [ ] Data model
@@ -79,14 +79,21 @@
     - [ ] Apply frameworks for developing applications in a web context (Dropwizard)
     - [ ] Data exchange (DAL/DAO), seeds
     - Programming paradigms and practices
-      - [ ] OOP, RX
-      - [ ] MVC
-      - [ ] REST
+      - [x] OOP, RX
+      - [x] MVC
+      - [x] REST
   - **Mobile development (Android)**
     - Java
       - [ ] Data types, data collections, classes, inheritance
 - App designer
   - **Interface design class**
     - [ ] User stories
+- Formalities
+  - [ ] Include a clear statement in every page - make it right
+  - [ ] Include a reference in every second page - make it academic
+  - [ ] Include a book reference in every 6th second page - make it academic
+  - [ ] Include REST in every second page - make it focused
+
+
 
 
