@@ -87,7 +87,7 @@
       - [ ] Data types, data collections, classes, inheritance
 - App designer
   - **Interface design class**
-    - [ ] User stories
+    - [x] User stories
 - Formalities
   - [ ] Include a clear statement in every page - make it right
   - [ ] Include a reference in every second page - make it academic
