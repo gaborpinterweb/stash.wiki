@@ -91,9 +91,11 @@
 - Formalities
   - [ ] Include a clear statement in every page - make it right
   - [ ] Include a reference in every second page - make it academic
+  - [ ] Include a why (that's why, the reason for this) in every page - make it problem focused
   - [ ] Include a book reference in every 6th second page - make it academic
   - [ ] Mention REST/Web Services/BaaS in every second page - make it focused
   - [ ] Each sub chapter should refer back to the previous sub chapter - make it structured
+
 
 
 
