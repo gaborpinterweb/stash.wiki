@@ -61,40 +61,40 @@
 
 - User authentication using JWT
   - **Web security class**
-    - [ ] CSRF
-    - [ ] Cryptography (encryption and hashing)
+    - [x] CSRF
+    - [x] Cryptography (encryption and hashing)
 - Database management (CRUD)
   - **Databases class**
-    - [ ] Schema design
-    - [ ] ER model
-    - [ ] Normalization
-    - [ ] Transactions
-    - [ ] Keys, foreign keys, cascading
-    - [ ] Implementation (SQL), migrations
+    - [x] Schema design
+    - [x] ER model
+    - [x] Normalization
+    - [x] Transactions
+    - [x] Keys, foreign keys, cascading
+    - [x] Implementation (SQL), migrations
   - **Web security class (SQL injection, XSS)**
 - Architecture
   - **Development environments class**
-    - [ ] Strongly typed, high-performance programming language (Java)
-    - [ ] IDEs, Git
-    - [ ] Apply frameworks for developing applications in a web context (Dropwizard)
-    - [ ] Data exchange (DAL/DAO), seeds
+    - [x] Strongly typed, high-performance programming language (Java)
+    - [x] IDEs, Git
+    - [x] Apply frameworks for developing applications in a web context (Dropwizard)
+    - [x] Data exchange (DAL/DAO), seeds
     - Programming paradigms and practices
       - [x] OOP, RX
       - [x] MVC
       - [x] REST
   - **Mobile development (Android)**
     - Java
-      - [ ] Data types, data collections, classes, inheritance
+      - [x] Data types, data collections, classes, inheritance
 - App designer
   - **Interface design class**
     - [x] User stories
 - Formalities
-  - [ ] Include a clear statement in every page - make it right
-  - [ ] Include a reference in every second page - make it academic
-  - [ ] Include a why (that's why, the reason for this) in every page - make it problem focused
-  - [ ] Include a book reference in every 6th second page - make it academic
-  - [ ] Mention REST/Web Services/BaaS in every second page - make it focused
-  - [ ] Each sub chapter should refer back to the previous sub chapter - make it structured
+  - [x] Include a clear statement in every page - make it right
+  - [x] Include a reference in every second page - make it academic
+  - [x] Include a why (that's why, the reason for this) in every page - make it problem focused
+  - [x] Include a book reference in every 6th second page - make it academic
+  - [x] Mention REST/Web Services/BaaS in every second page - make it focused
+  - [x] Each sub chapter should refer back to the previous sub chapter - make it structured
 
 
 
