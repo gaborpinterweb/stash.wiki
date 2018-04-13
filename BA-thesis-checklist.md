@@ -27,34 +27,34 @@
   - [x] Analysis: Who are the users and which are the intended user experiences
   - [x] Specifications - formal functional and non-functional requirements
   - Design of the solution
-    - [ ] System architecture
-    - [ ] Data model
-    - [ ] Visual interface
-    - [ ] Algorithms and other components
-    - [ ] Use graphics or visual presentation when possible
+    - [x] System architecture
+    - [x] Data model
+    - [x] Visual interface
+    - [x] Algorithms and other components
+    - [x] Use graphics or visual presentation when possible
 - Solution development and implementation (10-15 pages)
   - Software architecture
-    - [ ] Packages
-    - [ ] Distribution and installation
-    - [ ] Supported interfaces
-    - [ ] Input and output
-    - [ ] Supported file formats
-    - [ ] [REST Security](https://www.owasp.org/index.php/REST_Security_Cheat_Sheet)
-    - [ ] [REST API Security the right way](https://stormpath.com/blog/secure-your-rest-api-right-way)
-    - [ ] [API Keys](https://stormpath.com/blog/top-six-reasons-use-api-keys-and-how)
-    - [ ] DB: Horizontal vs. Vertical scaling (NoSQL vs SQL)
+    - [x] Packages
+    - [x] Distribution and installation
+    - [x] Supported interfaces
+    - [x] Input and output
+    - [x] Supported file formats
+    - [x] [REST Security](https://www.owasp.org/index.php/REST_Security_Cheat_Sheet)
+    - [x] [REST API Security the right way](https://stormpath.com/blog/secure-your-rest-api-right-way)
+    - [x] [API Keys](https://stormpath.com/blog/top-six-reasons-use-api-keys-and-how)
+    - [x] DB: Horizontal vs. Vertical scaling (NoSQL vs SQL)
   - Implementation and test environment
-    - [ ] Test plan, test suits
-    - [ ] Usability evolution
+    - [x] Test plan, test suits
+    - [x] Usability evolution
 - Conclusions (1 page)
-  - [ ] Brief summary: What has been done and what are the benefits
-  - [ ] Recommendation: future extensions and upgrades
+  - [x] Brief summary: What has been done and what are the benefits
+  - [x] Recommendation: future extensions and upgrades
 - Appendices
-  - [ ] [The Clean Coder](https://www.goodreads.com/book/show/10284614-the-clean-coder)
-  - [ ] RESTful Web APIs
-  - [ ] Reference of information sources, as many as possible ([template](http://www.ieee.org/documents/ieeecitationref.pdf))
-  - [ ] Installation guide, if appropiate
-  - [ ] User manual, if appropiate
+  - [x] [The Clean Coder](https://www.goodreads.com/book/show/10284614-the-clean-coder)
+  - [x] RESTful Web APIs
+  - [x] Reference of information sources, as many as possible ([template](http://www.ieee.org/documents/ieeecitationref.pdf))
+  - [x] Installation guide, if appropiate
+  - [x] User manual, if appropiate
 
 
 ## Topics
